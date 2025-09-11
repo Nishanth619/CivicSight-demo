@@ -1,0 +1,9 @@
+gradio>=4.0
+numpy
+pandas
+requests
+Pillow
+torch
+transformers
+sentence-transformers
+faiss-cpu
